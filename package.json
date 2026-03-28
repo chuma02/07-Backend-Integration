@@ -1,0 +1,10 @@
+{
+  "name": "07-backend-integration-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm --prefix enterprise-platform run dev",
+    "build": "npm --prefix enterprise-platform run build",
+    "start": "npm --prefix enterprise-platform run start",
+    "lint": "npm --prefix enterprise-platform run lint"
+  }
+}

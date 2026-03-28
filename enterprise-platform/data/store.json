@@ -1,0 +1,164 @@
+{
+  "users": [
+    {
+      "id": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "name": "Platform Admin",
+      "email": "admin@enterprise.local",
+      "passwordHash": "$2b$10$zjchXRRN3AMebAuXVckwguoXTBzfPAsxI86vd1Br1VAPyIbMqCZxG",
+      "role": "admin",
+      "createdAt": "2026-03-05T19:52:02.803Z"
+    },
+    {
+      "id": "24cb7d77-31e1-4e45-b752-91b4f7a31485",
+      "name": "chuma ebuka",
+      "email": "ev.chudechuma@gmail.com",
+      "role": "customer",
+      "passwordHash": "$2b$10$wRvXakrRwH83DMGnkZIUaeSWakCc5nsOUtsoh0Noq7EGMsMMLuCHC",
+      "createdAt": "2026-03-18T20:53:40.930Z"
+    },
+    {
+      "id": "2a44c5f6-f6f2-43f2-8e22-53144830902a",
+      "name": "Dav12345",
+      "email": "dav12345@gmail.com",
+      "role": "customer",
+      "passwordHash": "$2b$10$y4LQtBf3YNJ./3DyrbTLPOjElG6NwAcL0QpBNADEQheNMzz/oAGGu",
+      "createdAt": "2026-03-19T12:23:07.050Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "6789d0c9-b778-46c3-b744-a2b43bb43994",
+      "name": "Enterprise Laptop",
+      "description": "Secure business device with managed OS image",
+      "category": "hardware",
+      "price": 1499,
+      "stock": 24,
+      "status": "archived",
+      "createdAt": "2026-03-05T19:52:02.803Z",
+      "updatedAt": "2026-03-05T20:23:40.154Z"
+    },
+    {
+      "id": "3bedc570-6488-4fce-9c87-361b90c7e43a",
+      "name": "Team Collaboration License",
+      "description": "Annual SaaS license for collaboration workflows",
+      "category": "software",
+      "price": 299,
+      "stock": 500,
+      "status": "active",
+      "createdAt": "2026-03-05T19:52:02.803Z",
+      "updatedAt": "2026-03-05T19:52:02.803Z"
+    }
+  ],
+  "orders": [],
+  "inventoryEvents": [],
+  "auditLogs": [
+    {
+      "id": "1727c1c3-81b6-4bc0-92cc-33b31bac0c14",
+      "action": "auth.register",
+      "resource": "user",
+      "resourceId": "2a44c5f6-f6f2-43f2-8e22-53144830902a",
+      "actorId": "2a44c5f6-f6f2-43f2-8e22-53144830902a",
+      "ip": "::1",
+      "createdAt": "2026-03-19T12:23:07.052Z"
+    },
+    {
+      "id": "55ca21ed-68df-4709-899b-29fb61b276ea",
+      "action": "auth.login",
+      "resource": "user",
+      "resourceId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "actorId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "ip": "::1",
+      "createdAt": "2026-03-19T11:30:24.435Z"
+    },
+    {
+      "id": "b813b1cd-d2ce-44ef-96f0-1c7b85141198",
+      "action": "auth.login",
+      "resource": "user",
+      "resourceId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "actorId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "ip": "::1",
+      "createdAt": "2026-03-19T11:27:40.368Z"
+    },
+    {
+      "id": "eca0350c-6d03-489f-80d8-59fa9ef67979",
+      "action": "auth.login",
+      "resource": "user",
+      "resourceId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "actorId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "ip": "::1",
+      "createdAt": "2026-03-19T11:26:50.292Z"
+    },
+    {
+      "id": "af185668-6790-4fa0-ad50-b5aade5a724f",
+      "action": "auth.login",
+      "resource": "user",
+      "resourceId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "actorId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "ip": "::1",
+      "createdAt": "2026-03-19T11:25:07.334Z"
+    },
+    {
+      "id": "19b6957f-714e-4554-94cd-b17f7a3e8705",
+      "action": "auth.login",
+      "resource": "user",
+      "resourceId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "actorId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "ip": "::1",
+      "createdAt": "2026-03-18T23:52:59.301Z"
+    },
+    {
+      "id": "58ce478f-feda-446b-854d-6b740cc7b905",
+      "action": "auth.login",
+      "resource": "user",
+      "resourceId": "24cb7d77-31e1-4e45-b752-91b4f7a31485",
+      "actorId": "24cb7d77-31e1-4e45-b752-91b4f7a31485",
+      "ip": "::1",
+      "createdAt": "2026-03-18T21:40:40.817Z"
+    },
+    {
+      "id": "79355563-cade-4474-8c21-b8e7e7eaed6c",
+      "action": "auth.register",
+      "resource": "user",
+      "resourceId": "24cb7d77-31e1-4e45-b752-91b4f7a31485",
+      "actorId": "24cb7d77-31e1-4e45-b752-91b4f7a31485",
+      "ip": "::1",
+      "createdAt": "2026-03-18T20:53:40.930Z"
+    },
+    {
+      "id": "57a84b5e-eb5e-4ad8-8af2-33b2da8de960",
+      "action": "product.archive",
+      "resource": "product",
+      "resourceId": "6789d0c9-b778-46c3-b744-a2b43bb43994",
+      "actorId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "ip": "::ffff:192.168.56.1",
+      "createdAt": "2026-03-05T20:23:40.155Z"
+    },
+    {
+      "id": "5e5454bb-d682-4a17-adf7-b26a6a82b12f",
+      "action": "auth.login",
+      "resource": "user",
+      "resourceId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "actorId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "ip": "::ffff:192.168.56.1",
+      "createdAt": "2026-03-05T20:23:23.742Z"
+    },
+    {
+      "id": "d89c17a5-059d-4350-ac2a-fcbfbf211924",
+      "action": "auth.login",
+      "resource": "user",
+      "resourceId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "actorId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "ip": "::1",
+      "createdAt": "2026-03-05T19:54:47.144Z"
+    },
+    {
+      "id": "2fdc649f-f83e-4694-bf67-2ee83a2cd8ae",
+      "action": "auth.login",
+      "resource": "user",
+      "resourceId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "actorId": "94ff24cc-3468-4aaf-8bb2-182c1c1faf45",
+      "ip": "::1",
+      "createdAt": "2026-03-05T19:52:03.015Z"
+    }
+  ]
+}
